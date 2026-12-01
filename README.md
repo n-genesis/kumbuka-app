@@ -46,8 +46,6 @@ Kumbuka is a simple Notebooks/Record Management Web Application built as a portf
 
 ![Dashboard](./screenshot-preview.webp)
 
-***Check Out:*** The project's [TODO.md list](./TODO.md) and [dev-notes file](./dev-notes.md) to see changelogs and planned updates and additions. [Here's a Google Doc]( https://docs.google.com/document/d/1-cpAjEaZSQvS6A5ZcgJN0wKay-YI9Nf7xm1bFfvkC3s/edit?usp=sharing) with some applications development plans. 
-
 
 ### Updates
 - Comment Controller & Cell using AJAX
